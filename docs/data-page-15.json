@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T21:58:52Z",
-  "total_entries": 3985,
+  "generated_at": "2026-12-30T21:44:32Z",
+  "total_entries": 3983,
   "pages": 40,
   "page": 15,
   "page_size": 100,
@@ -13,9 +13,9 @@
       "change_type": "unmapped_method",
       "permission": "",
       "role": "",
-      "service": "chat",
-      "method": "chat.spaces.streamMessages.appendStreamMessageContent",
-      "severity": "INFO",
+      "service": "iam",
+      "method": "iam.organizations.locations.workloadIdentityPools.patch",
+      "severity": "HIGH",
       "tags": [],
       "details": {
         "note": "New method has no permission mapping"
@@ -29,9 +29,9 @@
       "change_type": "unmapped_method",
       "permission": "",
       "role": "",
-      "service": "iam",
-      "method": "iam.organizations.locations.workloadIdentityPools.list",
-      "severity": "INFO",
+      "service": "chat",
+      "method": "chat.spaces.streamMessages.delete",
+      "severity": "HIGH",
       "tags": [],
       "details": {
         "note": "New method has no permission mapping"
@@ -46,7 +46,7 @@
       "permission": "",
       "role": "",
       "service": "chat",
-      "method": "chat.spaces.streamMessages.patch",
+      "method": "chat.spaces.streamMessages.create",
       "severity": "HIGH",
       "tags": [],
       "details": {
@@ -62,8 +62,8 @@
       "permission": "",
       "role": "",
       "service": "container",
-      "method": "container.projects.locations.acceleratorNetworkProfiles.create",
-      "severity": "HIGH",
+      "method": "container.projects.locations.acceleratorNetworkProfiles.list",
+      "severity": "INFO",
       "tags": [],
       "details": {
         "note": "New method has no permission mapping"
@@ -93,8 +93,8 @@
       "change_type": "unmapped_method",
       "permission": "",
       "role": "",
-      "service": "chat",
-      "method": "chat.spaces.streamMessages.commit",
+      "service": "iam",
+      "method": "iam.organizations.locations.workloadIdentityPools.list",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -103,22 +103,6 @@
     },
     {
       "id": "2026-12-12-1407",
-      "date": "2026-12-12",
-      "commit": "9bcc3677add6",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "chat",
-      "method": "chat.spaces.streamMessages.delete",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-12-1408",
       "date": "2026-12-12",
       "commit": "9bcc3677add6",
       "dimension": "method_map",
@@ -134,6 +118,22 @@
       }
     },
     {
+      "id": "2026-12-12-1408",
+      "date": "2026-12-12",
+      "commit": "9bcc3677add6",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "chat",
+      "method": "chat.spaces.streamMessages.appendStreamMessageContent",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
       "id": "2026-12-12-1409",
       "date": "2026-12-12",
       "commit": "9bcc3677add6",
@@ -141,9 +141,9 @@
       "change_type": "unmapped_method",
       "permission": "",
       "role": "",
-      "service": "container",
-      "method": "container.projects.locations.acceleratorNetworkProfiles.list",
-      "severity": "INFO",
+      "service": "chat",
+      "method": "chat.spaces.streamMessages.patch",
+      "severity": "HIGH",
       "tags": [],
       "details": {
         "note": "New method has no permission mapping"
@@ -157,12 +157,12 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "monitoring",
-      "method": "monitoring.prometheus.api.v2.write",
+      "service": "vmmigration",
+      "method": "vmmigration.projects.locations.sources.migratingVms.cloneJobs.batchCreate",
       "severity": "INFO",
       "tags": [],
       "details": {
-        "service": "monitoring"
+        "service": "vmmigration"
       }
     },
     {
@@ -174,7 +174,7 @@
       "permission": "",
       "role": "",
       "service": "vmmigration",
-      "method": "vmmigration.projects.locations.sources.migratingVms.batchFinalizeMigrations",
+      "method": "vmmigration.projects.locations.sources.migratingVms.cutoverJobs.batchCreate",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -190,7 +190,7 @@
       "permission": "",
       "role": "",
       "service": "vmmigration",
-      "method": "vmmigration.projects.locations.sources.migratingVms.batchStartMigrations",
+      "method": "vmmigration.projects.locations.sources.migratingVms.batchFinalizeMigrations",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -206,7 +206,7 @@
       "permission": "",
       "role": "",
       "service": "vmmigration",
-      "method": "vmmigration.projects.locations.sources.migratingVms.cloneJobs.batchCreate",
+      "method": "vmmigration.projects.locations.sources.migratingVms.batchCreate",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -222,7 +222,7 @@
       "permission": "",
       "role": "",
       "service": "vmmigration",
-      "method": "vmmigration.projects.locations.sources.migratingVms.cutoverJobs.batchCreate",
+      "method": "vmmigration.projects.locations.sources.migratingVms.batchStartMigrations",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -237,48 +237,16 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "vmmigration",
-      "method": "vmmigration.projects.locations.sources.migratingVms.batchCreate",
+      "service": "monitoring",
+      "method": "monitoring.prometheus.api.v2.write",
       "severity": "INFO",
       "tags": [],
       "details": {
-        "service": "vmmigration"
+        "service": "monitoring"
       }
     },
     {
       "id": "2026-12-11-1416",
-      "date": "2026-12-11",
-      "commit": "9ac800a10e5a",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "vmmigration",
-      "method": "vmmigration.projects.locations.sources.migratingVms.batchFinalizeMigrations",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-11-1417",
-      "date": "2026-12-11",
-      "commit": "9ac800a10e5a",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "vmmigration",
-      "method": "vmmigration.projects.locations.sources.migratingVms.batchStartMigrations",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-11-1418",
       "date": "2026-12-11",
       "commit": "9ac800a10e5a",
       "dimension": "method_map",
@@ -294,7 +262,7 @@
       }
     },
     {
-      "id": "2026-12-11-1419",
+      "id": "2026-12-11-1417",
       "date": "2026-12-11",
       "commit": "9ac800a10e5a",
       "dimension": "method_map",
@@ -310,15 +278,15 @@
       }
     },
     {
-      "id": "2026-12-11-1420",
+      "id": "2026-12-11-1418",
       "date": "2026-12-11",
       "commit": "9ac800a10e5a",
       "dimension": "method_map",
       "change_type": "unmapped_method",
       "permission": "",
       "role": "",
-      "service": "monitoring",
-      "method": "monitoring.prometheus.api.v2.write",
+      "service": "vmmigration",
+      "method": "vmmigration.projects.locations.sources.migratingVms.batchFinalizeMigrations",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -326,7 +294,7 @@
       }
     },
     {
-      "id": "2026-12-11-1421",
+      "id": "2026-12-11-1419",
       "date": "2026-12-11",
       "commit": "9ac800a10e5a",
       "dimension": "method_map",
@@ -342,6 +310,38 @@
       }
     },
     {
+      "id": "2026-12-11-1420",
+      "date": "2026-12-11",
+      "commit": "9ac800a10e5a",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "vmmigration",
+      "method": "vmmigration.projects.locations.sources.migratingVms.batchStartMigrations",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-11-1421",
+      "date": "2026-12-11",
+      "commit": "9ac800a10e5a",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "monitoring",
+      "method": "monitoring.prometheus.api.v2.write",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
       "id": "2026-12-10-1422",
       "date": "2026-12-10",
       "commit": "13150a0b30af",
@@ -349,12 +349,12 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "discoveryengine",
-      "method": "discoveryengine.projects.locations.notebooks.interactSources",
+      "service": "iam",
+      "method": "iam.locations.workforcePools.installedApps.get",
       "severity": "INFO",
       "tags": [],
       "details": {
-        "service": "discoveryengine"
+        "service": "iam"
       }
     },
     {
@@ -366,7 +366,7 @@
       "permission": "",
       "role": "",
       "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.undelete",
+      "method": "iam.locations.workforcePools.installedApps.list",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -382,8 +382,8 @@
       "permission": "",
       "role": "",
       "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.get",
-      "severity": "INFO",
+      "method": "iam.locations.workforcePools.installedApps.create",
+      "severity": "HIGH",
       "tags": [],
       "details": {
         "service": "iam"
@@ -398,7 +398,7 @@
       "permission": "",
       "role": "",
       "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.patch",
+      "method": "iam.locations.workforcePools.installedApps.delete",
       "severity": "HIGH",
       "tags": [],
       "details": {
@@ -414,7 +414,7 @@
       "permission": "",
       "role": "",
       "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.create",
+      "method": "iam.locations.workforcePools.installedApps.patch",
       "severity": "HIGH",
       "tags": [],
       "details": {
@@ -430,7 +430,7 @@
       "permission": "",
       "role": "",
       "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.list",
+      "method": "iam.locations.workforcePools.installedApps.undelete",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -445,64 +445,16 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.delete",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "service": "iam"
-      }
-    },
-    {
-      "id": "2026-12-10-1429",
-      "date": "2026-12-10",
-      "commit": "13150a0b30af",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
       "service": "discoveryengine",
       "method": "discoveryengine.projects.locations.notebooks.interactSources",
       "severity": "INFO",
       "tags": [],
       "details": {
-        "note": "New method has no permission mapping"
+        "service": "discoveryengine"
       }
     },
     {
-      "id": "2026-12-10-1430",
-      "date": "2026-12-10",
-      "commit": "13150a0b30af",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.create",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-10-1431",
-      "date": "2026-12-10",
-      "commit": "13150a0b30af",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.undelete",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-10-1432",
+      "id": "2026-12-10-1429",
       "date": "2026-12-10",
       "commit": "13150a0b30af",
       "dimension": "method_map",
@@ -518,23 +470,7 @@
       }
     },
     {
-      "id": "2026-12-10-1433",
-      "date": "2026-12-10",
-      "commit": "13150a0b30af",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "iam",
-      "method": "iam.locations.workforcePools.installedApps.patch",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-10-1434",
+      "id": "2026-12-10-1430",
       "date": "2026-12-10",
       "commit": "13150a0b30af",
       "dimension": "method_map",
@@ -550,7 +486,39 @@
       }
     },
     {
-      "id": "2026-12-10-1435",
+      "id": "2026-12-10-1431",
+      "date": "2026-12-10",
+      "commit": "13150a0b30af",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "discoveryengine",
+      "method": "discoveryengine.projects.locations.notebooks.interactSources",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-10-1432",
+      "date": "2026-12-10",
+      "commit": "13150a0b30af",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "iam",
+      "method": "iam.locations.workforcePools.installedApps.create",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-10-1433",
       "date": "2026-12-10",
       "commit": "13150a0b30af",
       "dimension": "method_map",
@@ -566,103 +534,39 @@
       }
     },
     {
+      "id": "2026-12-10-1434",
+      "date": "2026-12-10",
+      "commit": "13150a0b30af",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "iam",
+      "method": "iam.locations.workforcePools.installedApps.patch",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-10-1435",
+      "date": "2026-12-10",
+      "commit": "13150a0b30af",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "iam",
+      "method": "iam.locations.workforcePools.installedApps.undelete",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
       "id": "2026-12-09-1436",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "added",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.delete",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "service": "dataplex"
-      }
-    },
-    {
-      "id": "2026-12-09-1437",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "added",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.create",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "service": "dataplex"
-      }
-    },
-    {
-      "id": "2026-12-09-1438",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "added",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.list",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "dataplex"
-      }
-    },
-    {
-      "id": "2026-12-09-1439",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "added",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.get",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "dataplex"
-      }
-    },
-    {
-      "id": "2026-12-09-1440",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "added",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.patch",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "service": "dataplex"
-      }
-    },
-    {
-      "id": "2026-12-09-1441",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "added",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryGroups.entryLinks.list",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "dataplex"
-      }
-    },
-    {
-      "id": "2026-12-09-1442",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "methods",
@@ -678,7 +582,7 @@
       }
     },
     {
-      "id": "2026-12-09-1443",
+      "id": "2026-12-09-1437",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "methods",
@@ -694,231 +598,7 @@
       }
     },
     {
-      "id": "2026-12-09-1444",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.refreshRuntimeTokenInternal",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1445",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.testIamPermissions",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1446",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.create",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1447",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.switch",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1448",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.get",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1449",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.patch",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1450",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.setIamPolicy",
-      "severity": "CRITICAL",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1451",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.start",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1452",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.list",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1453",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.reportEvent",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1454",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.stop",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1455",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.reset",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1456",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.getIamPolicy",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1457",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "removed",
-      "permission": "",
-      "role": "",
-      "service": "notebooks",
-      "method": "notebooks.projects.locations.runtimes.migrate",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "notebooks"
-      }
-    },
-    {
-      "id": "2026-12-09-1458",
+      "id": "2026-12-09-1438",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "methods",
@@ -934,7 +614,71 @@
       }
     },
     {
-      "id": "2026-12-09-1459",
+      "id": "2026-12-09-1439",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.getIamPolicy",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1440",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.patch",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1441",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.refreshRuntimeTokenInternal",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1442",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.reset",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1443",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "methods",
@@ -950,6 +694,262 @@
       }
     },
     {
+      "id": "2026-12-09-1444",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.setIamPolicy",
+      "severity": "CRITICAL",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1445",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.start",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1446",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.list",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1447",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.reportEvent",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1448",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.migrate",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1449",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.create",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1450",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.get",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1451",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.stop",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1452",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.testIamPermissions",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1453",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "removed",
+      "permission": "",
+      "role": "",
+      "service": "notebooks",
+      "method": "notebooks.projects.locations.runtimes.switch",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "notebooks"
+      }
+    },
+    {
+      "id": "2026-12-09-1454",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "added",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.create",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "service": "dataplex"
+      }
+    },
+    {
+      "id": "2026-12-09-1455",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "added",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.get",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "dataplex"
+      }
+    },
+    {
+      "id": "2026-12-09-1456",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "added",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryGroups.entryLinks.list",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "dataplex"
+      }
+    },
+    {
+      "id": "2026-12-09-1457",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "added",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.list",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "dataplex"
+      }
+    },
+    {
+      "id": "2026-12-09-1458",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "added",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.patch",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "service": "dataplex"
+      }
+    },
+    {
+      "id": "2026-12-09-1459",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "added",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.delete",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "service": "dataplex"
+      }
+    },
+    {
       "id": "2026-12-09-1460",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
@@ -957,12 +957,12 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "chat",
-      "method": "chat.spaces.threads.list",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.operations.cancel",
       "severity": "INFO",
       "tags": [],
       "details": {
-        "service": "chat"
+        "service": "secretmanager"
       }
     },
     {
@@ -973,32 +973,16 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "chat",
-      "method": "chat.spaces.threads.patch",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.backups.create",
       "severity": "HIGH",
       "tags": [],
       "details": {
-        "service": "chat"
+        "service": "secretmanager"
       }
     },
     {
       "id": "2026-12-09-1462",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "methods",
-      "change_type": "added",
-      "permission": "",
-      "role": "",
-      "service": "chat",
-      "method": "chat.spaces.threads.get",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "service": "chat"
-      }
-    },
-    {
-      "id": "2026-12-09-1463",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "methods",
@@ -1014,7 +998,7 @@
       }
     },
     {
-      "id": "2026-12-09-1464",
+      "id": "2026-12-09-1463",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "methods",
@@ -1023,6 +1007,22 @@
       "role": "",
       "service": "secretmanager",
       "method": "secretmanager.projects.locations.operations.get",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "service": "secretmanager"
+      }
+    },
+    {
+      "id": "2026-12-09-1464",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "methods",
+      "change_type": "added",
+      "permission": "",
+      "role": "",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.backups.list",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -1038,7 +1038,7 @@
       "permission": "",
       "role": "",
       "service": "secretmanager",
-      "method": "secretmanager.projects.locations.operations.cancel",
+      "method": "secretmanager.projects.locations.backups.restore",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -1054,8 +1054,8 @@
       "permission": "",
       "role": "",
       "service": "secretmanager",
-      "method": "secretmanager.projects.locations.operations.list",
-      "severity": "INFO",
+      "method": "secretmanager.projects.locations.backups.patch",
+      "severity": "HIGH",
       "tags": [],
       "details": {
         "service": "secretmanager"
@@ -1070,7 +1070,7 @@
       "permission": "",
       "role": "",
       "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.list",
+      "method": "secretmanager.projects.locations.operations.list",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -1086,8 +1086,8 @@
       "permission": "",
       "role": "",
       "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.create",
-      "severity": "HIGH",
+      "method": "secretmanager.projects.locations.backups.get",
+      "severity": "INFO",
       "tags": [],
       "details": {
         "service": "secretmanager"
@@ -1101,12 +1101,12 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.restore",
-      "severity": "INFO",
+      "service": "chat",
+      "method": "chat.spaces.threads.patch",
+      "severity": "HIGH",
       "tags": [],
       "details": {
-        "service": "secretmanager"
+        "service": "chat"
       }
     },
     {
@@ -1117,12 +1117,12 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.get",
+      "service": "chat",
+      "method": "chat.spaces.threads.list",
       "severity": "INFO",
       "tags": [],
       "details": {
-        "service": "secretmanager"
+        "service": "chat"
       }
     },
     {
@@ -1133,12 +1133,12 @@
       "change_type": "added",
       "permission": "",
       "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.patch",
-      "severity": "HIGH",
+      "service": "chat",
+      "method": "chat.spaces.threads.get",
+      "severity": "INFO",
       "tags": [],
       "details": {
-        "service": "secretmanager"
+        "service": "chat"
       }
     },
     {
@@ -1150,7 +1150,7 @@
       "permission": "",
       "role": "",
       "service": "secretmanager",
-      "method": "secretmanager.projects.locations.operations.get",
+      "method": "secretmanager.projects.locations.backups.restore",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -1159,150 +1159,6 @@
     },
     {
       "id": "2026-12-09-1473",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.operations.cancel",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1474",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.create",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1475",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.list",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1476",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryGroups.entryLinks.list",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1477",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.delete",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1478",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.delete",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1479",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.patch",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1480",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "dataplex",
-      "method": "dataplex.projects.locations.entryLinkTypes.get",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1481",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "chat",
-      "method": "chat.spaces.threads.list",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1482",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "method_map",
@@ -1318,15 +1174,15 @@
       }
     },
     {
-      "id": "2026-12-09-1483",
+      "id": "2026-12-09-1474",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "method_map",
       "change_type": "unmapped_method",
       "permission": "",
       "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.operations.list",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.list",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -1334,55 +1190,7 @@
       }
     },
     {
-      "id": "2026-12-09-1484",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "chat",
-      "method": "chat.spaces.threads.get",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1485",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.restore",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1486",
-      "date": "2026-12-09",
-      "commit": "e5e21e853005",
-      "dimension": "method_map",
-      "change_type": "unmapped_method",
-      "permission": "",
-      "role": "",
-      "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.get",
-      "severity": "INFO",
-      "tags": [],
-      "details": {
-        "note": "New method has no permission mapping"
-      }
-    },
-    {
-      "id": "2026-12-09-1487",
+      "id": "2026-12-09-1475",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "method_map",
@@ -1398,7 +1206,7 @@
       }
     },
     {
-      "id": "2026-12-09-1488",
+      "id": "2026-12-09-1476",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "method_map",
@@ -1406,7 +1214,7 @@
       "permission": "",
       "role": "",
       "service": "secretmanager",
-      "method": "secretmanager.projects.locations.backups.list",
+      "method": "secretmanager.projects.locations.operations.list",
       "severity": "INFO",
       "tags": [],
       "details": {
@@ -1414,7 +1222,23 @@
       }
     },
     {
-      "id": "2026-12-09-1489",
+      "id": "2026-12-09-1477",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.create",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1478",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "method_map",
@@ -1430,7 +1254,103 @@
       }
     },
     {
-      "id": "2026-12-09-1490",
+      "id": "2026-12-09-1479",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.backups.delete",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1480",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "chat",
+      "method": "chat.spaces.threads.list",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1481",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.backups.list",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1482",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.patch",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1483",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.backups.get",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1484",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.operations.get",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1485",
       "date": "2026-12-09",
       "commit": "e5e21e853005",
       "dimension": "method_map",
@@ -1439,6 +1359,86 @@
       "role": "",
       "service": "secretmanager",
       "method": "secretmanager.projects.locations.backups.patch",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1486",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.get",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1487",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "secretmanager",
+      "method": "secretmanager.projects.locations.operations.cancel",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1488",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "chat",
+      "method": "chat.spaces.threads.get",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1489",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryGroups.entryLinks.list",
+      "severity": "INFO",
+      "tags": [],
+      "details": {
+        "note": "New method has no permission mapping"
+      }
+    },
+    {
+      "id": "2026-12-09-1490",
+      "date": "2026-12-09",
+      "commit": "e5e21e853005",
+      "dimension": "method_map",
+      "change_type": "unmapped_method",
+      "permission": "",
+      "role": "",
+      "service": "dataplex",
+      "method": "dataplex.projects.locations.entryLinkTypes.delete",
       "severity": "HIGH",
       "tags": [],
       "details": {
@@ -1522,15 +1522,15 @@
       "date": "2026-12-07",
       "commit": "3e88ca658af4",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.memoryRevisions.list",
-      "role": "roles/aiplatform.editor",
-      "service": "aiplatform",
+      "change_type": "permission_added_to_role",
+      "permission": "accesscontextmanager.accessLevels.list",
+      "role": "roles/wiz.cloudInventoryViewer",
+      "service": "accesscontextmanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1538,15 +1538,15 @@
       "date": "2026-12-07",
       "commit": "3e88ca658af4",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.memoryRevisions.list",
-      "role": "roles/aiplatform.customCodeServiceAgent",
-      "service": "aiplatform",
+      "change_type": "permission_added_to_role",
+      "permission": "securesourcemanager.repositories.list",
+      "role": "roles/wiz.cloudInventoryViewer",
+      "service": "securesourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1554,15 +1554,15 @@
       "date": "2026-12-07",
       "commit": "3e88ca658af4",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.memoryRevisions.list",
-      "role": "roles/aiplatform.serviceAgent",
-      "service": "aiplatform",
+      "change_type": "permission_added_to_role",
+      "permission": "ces.apps.deleteTagBinding",
+      "role": "roles/dlp.projectdriver",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1570,15 +1570,15 @@
       "date": "2026-12-07",
       "commit": "3e88ca658af4",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.memoryRevisions.list",
-      "role": "roles/dlp.projectdriver",
-      "service": "aiplatform",
+      "change_type": "permission_added_to_role",
+      "permission": "ces.apps.deleteTagBinding",
+      "role": "roles/ces.appEditor",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1586,15 +1586,15 @@
       "date": "2026-12-07",
       "commit": "3e88ca658af4",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.memoryRevisions.list",
-      "role": "roles/aiplatform.viewer",
-      "service": "aiplatform",
+      "change_type": "permission_added_to_role",
+      "permission": "cloudsecuritycompliance.frameworks.get",
+      "role": "roles/saasservicemgmt.serviceAgent",
+      "service": "cloudsecuritycompliance",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1603,11 +1603,11 @@
       "commit": "3e88ca658af4",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "aiplatform.voices.create",
-      "role": "roles/aiplatform.editor",
-      "service": "aiplatform",
+      "permission": "domains.registrations.list",
+      "role": "roles/wiz.cloudInventoryViewer",
+      "service": "domains",
       "method": "",
-      "severity": "HIGH",
+      "severity": "MEDIUM",
       "tags": [],
       "details": {
         "undocumented": true
@@ -1619,11 +1619,11 @@
       "CRITICAL": 41,
       "HIGH": 756,
       "MEDIUM": 3050,
-      "INFO": 138
+      "INFO": 136
     },
     "by_dimension": {
-      "methods": 139,
-      "method_map": 62,
+      "methods": 138,
+      "method_map": 61,
       "predefined_roles": 10,
       "role_permissions": 3774
     },
