@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:39:55Z",
+  "generated_at": "2027-01-01T21:53:46Z",
   "total_entries": 3983,
   "pages": 40,
   "page": 28,
@@ -10,26 +10,10 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "faulttesting.experiments.listEffectiveTags",
-      "role": "roles/dlp.projectdriver",
-      "service": "faulttesting",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2702",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "telemetrymanagement.operations.list",
-      "role": "roles/iam.supportUser",
-      "service": "telemetrymanagement",
+      "permission": "configdelivery.fleetPackages.deleteTagBinding",
+      "role": "roles/resourcemanager.tagUser",
+      "service": "configdelivery",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -38,14 +22,14 @@
       }
     },
     {
-      "id": "2026-12-06-2703",
+      "id": "2026-12-06-2702",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "telemetrymanagement.operations.list",
-      "role": "roles/reader",
-      "service": "telemetrymanagement",
+      "permission": "configdelivery.fleetPackages.deleteTagBinding",
+      "role": "roles/dlp.projectdriver",
+      "service": "configdelivery",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -54,14 +38,30 @@
       }
     },
     {
+      "id": "2026-12-06-2703",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "dataplex.entries.getData",
+      "role": "roles/reader",
+      "service": "dataplex",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
       "id": "2026-12-06-2704",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "telemetrymanagement.operations.list",
-      "role": "roles/iam.securityReviewer",
-      "service": "telemetrymanagement",
+      "permission": "dataplex.entries.getData",
+      "role": "roles/iam.supportUser",
+      "service": "dataplex",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -74,15 +74,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "telemetrymanagement.operations.list",
-      "role": "roles/iam.securityAdmin",
-      "service": "telemetrymanagement",
+      "change_type": "permission_added_to_role",
+      "permission": "kokoro.operations.get",
+      "role": "roles/kokoro.admin",
+      "service": "kokoro",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -91,9 +91,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "resourcemanager.projects.get",
-      "role": "roles/telemetrymanagement.viewer",
-      "service": "resourcemanager",
+      "permission": "kokoro.operations.get",
+      "role": "roles/iam.supportUser",
+      "service": "kokoro",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -106,15 +106,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "resourcemanager.projects.get",
-      "role": "roles/kokoro.admin",
-      "service": "resourcemanager",
+      "change_type": "permission_removed_from_role",
+      "permission": "kokoro.operations.get",
+      "role": "roles/reader",
+      "service": "kokoro",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -123,9 +123,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "resourcemanager.projects.get",
-      "role": "roles/telemetrymanagement.admin",
-      "service": "resourcemanager",
+      "permission": "pubsub.topics.publish",
+      "role": "roles/automotivecustomdata.serviceAgent",
+      "service": "pubsub",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -139,9 +139,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "resourcemanager.projects.get",
-      "role": "roles/kokoro.viewer",
-      "service": "resourcemanager",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/dlp.orgdriver",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -155,9 +155,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "resourcemanager.projects.get",
-      "role": "roles/kokoro.editor",
-      "service": "resourcemanager",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/aiplatform.user",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -171,9 +171,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "iam.googleapis.com-workforcePoolInstalledApps.list",
-      "role": "roles/iam.supportUser",
-      "service": "iam",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/iam.dataScientist",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -186,15 +186,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "iam.googleapis.com-workforcePoolInstalledApps.list",
-      "role": "roles/reader",
-      "service": "iam",
+      "change_type": "permission_added_to_role",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/iam.supportUser",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -203,9 +203,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "iam.googleapis.com-workforcePoolInstalledApps.list",
-      "role": "roles/iam.securityReviewer",
-      "service": "iam",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/reader",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -219,9 +219,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "iam.googleapis.com-workforcePoolInstalledApps.list",
-      "role": "roles/iam.securityAdmin",
-      "service": "iam",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/dlp.projectdriver",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -234,15 +234,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "chronicle.remediationPlans.execute",
-      "role": "roles/chronicle.serviceAgent",
-      "service": "chronicle",
+      "change_type": "permission_removed_from_role",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/aiplatform.serviceAgent",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -251,9 +251,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "chronicle.remediationPlans.execute",
-      "role": "roles/chronicle.admin",
-      "service": "chronicle",
+      "permission": "aiplatform.responses.get",
+      "role": "roles/aiplatform.customCodeServiceAgent",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -266,15 +266,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "chronicle.remediationPlans.execute",
-      "role": "roles/chronicle.editor",
-      "service": "chronicle",
+      "change_type": "permission_added_to_role",
+      "permission": "securesourcemanager.instances.deleteTagBinding",
+      "role": "roles/dlp.orgdriver",
+      "service": "securesourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -283,9 +283,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "chronicle.investigationSteps.list",
-      "role": "roles/chronicle.serviceAgent",
-      "service": "chronicle",
+      "permission": "securesourcemanager.instances.deleteTagBinding",
+      "role": "roles/resourcemanager.tagUser",
+      "service": "securesourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -298,200 +298,8 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.update",
-      "role": "roles/composer.serviceAgent",
-      "service": "networkservices",
-      "method": "",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2720",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.update",
-      "role": "roles/dataflow.serviceAgent",
-      "service": "networkservices",
-      "method": "",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2721",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.update",
-      "role": "roles/cloudtpu.serviceAgent",
-      "service": "networkservices",
-      "method": "",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2722",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.update",
-      "role": "roles/aiplatform.serviceAgent",
-      "service": "networkservices",
-      "method": "",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2723",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.update",
-      "role": "roles/compute.networkAdmin",
-      "service": "networkservices",
-      "method": "",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2724",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.update",
-      "role": "roles/networkservices.serviceExtensionsAdmin",
-      "service": "networkservices",
-      "method": "",
-      "severity": "HIGH",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2725",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listEffectiveTags",
-      "role": "roles/iam.supportUser",
-      "service": "securesourcemanager",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2726",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listEffectiveTags",
-      "role": "roles/resourcemanager.tagViewer",
-      "service": "securesourcemanager",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2727",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listEffectiveTags",
-      "role": "roles/securesourcemanager.viewer",
-      "service": "securesourcemanager",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2728",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listEffectiveTags",
-      "role": "roles/resourcemanager.tagUser",
-      "service": "securesourcemanager",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2729",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listEffectiveTags",
-      "role": "roles/dlp.orgdriver",
-      "service": "securesourcemanager",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2730",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "securesourcemanager.instances.listEffectiveTags",
-      "role": "roles/reader",
-      "service": "securesourcemanager",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2731",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "securesourcemanager.instances.listEffectiveTags",
+      "permission": "securesourcemanager.instances.deleteTagBinding",
       "role": "roles/dlp.projectdriver",
       "service": "securesourcemanager",
       "method": "",
@@ -502,71 +310,23 @@
       }
     },
     {
-      "id": "2026-12-06-2732",
+      "id": "2026-12-06-2720",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.list",
-      "role": "roles/iam.supportUser",
-      "service": "networkservices",
+      "permission": "alloydb.clusters.create",
+      "role": "roles/firebasedataconnect.serviceAgent",
+      "service": "alloydb",
       "method": "",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "tags": [],
       "details": {
         "undocumented": true
       }
     },
     {
-      "id": "2026-12-06-2733",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.list",
-      "role": "roles/dataflow.serviceAgent",
-      "service": "networkservices",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2734",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.list",
-      "role": "roles/compute.networkViewer",
-      "service": "networkservices",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2735",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.list",
-      "role": "roles/composer.serviceAgent",
-      "service": "networkservices",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2736",
+      "id": "2026-12-06-2721",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
@@ -582,7 +342,23 @@
       }
     },
     {
-      "id": "2026-12-06-2737",
+      "id": "2026-12-06-2722",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "networkservices.extensionBindings.list",
+      "role": "roles/compute.networkViewer",
+      "service": "networkservices",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2723",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
@@ -598,23 +374,55 @@
       }
     },
     {
-      "id": "2026-12-06-2738",
+      "id": "2026-12-06-2724",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
+      "change_type": "permission_added_to_role",
       "permission": "networkservices.extensionBindings.list",
-      "role": "roles/aiplatform.serviceAgent",
+      "role": "roles/composer.serviceAgent",
       "service": "networkservices",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
-      "id": "2026-12-06-2739",
+      "id": "2026-12-06-2725",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "networkservices.extensionBindings.list",
+      "role": "roles/dataflow.serviceAgent",
+      "service": "networkservices",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2726",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "networkservices.extensionBindings.list",
+      "role": "roles/iam.supportUser",
+      "service": "networkservices",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2727",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
@@ -630,39 +438,7 @@
       }
     },
     {
-      "id": "2026-12-06-2740",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.list",
-      "role": "roles/compute.networkAdmin",
-      "service": "networkservices",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2741",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.list",
-      "role": "roles/iam.securityReviewer",
-      "service": "networkservices",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2742",
+      "id": "2026-12-06-2728",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
@@ -678,7 +454,7 @@
       }
     },
     {
-      "id": "2026-12-06-2743",
+      "id": "2026-12-06-2729",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
@@ -694,13 +470,237 @@
       }
     },
     {
+      "id": "2026-12-06-2730",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "networkservices.extensionBindings.list",
+      "role": "roles/aiplatform.serviceAgent",
+      "service": "networkservices",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2731",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "networkservices.extensionBindings.list",
+      "role": "roles/iam.securityReviewer",
+      "service": "networkservices",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2732",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "networkservices.extensionBindings.list",
+      "role": "roles/compute.networkAdmin",
+      "service": "networkservices",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2733",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "aiplatform.memories.retrieve",
+      "role": "roles/aiplatform.serviceAgent",
+      "service": "aiplatform",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2734",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "aiplatform.memories.retrieve",
+      "role": "roles/aiplatform.customCodeServiceAgent",
+      "service": "aiplatform",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2735",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "aiplatform.memories.retrieve",
+      "role": "roles/aiplatform.user",
+      "service": "aiplatform",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2736",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "aiplatform.memories.retrieve",
+      "role": "roles/iam.dataScientist",
+      "service": "aiplatform",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2737",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "geminicloudassist.agents.create",
+      "role": "roles/geminicloudassist.user",
+      "service": "geminicloudassist",
+      "method": "",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2738",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "geminicloudassist.agents.create",
+      "role": "roles/geminicloudassist.admin",
+      "service": "geminicloudassist",
+      "method": "",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2739",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "alloydb.instances.list",
+      "role": "roles/firebasedataconnect.serviceAgent",
+      "service": "alloydb",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2740",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/resourcemanager.tagViewer",
+      "service": "securesourcemanager",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2741",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/securesourcemanager.repoAdmin",
+      "service": "securesourcemanager",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2742",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/securesourcemanager.viewer",
+      "service": "securesourcemanager",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2743",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/resourcemanager.tagUser",
+      "service": "securesourcemanager",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
       "id": "2026-12-06-2744",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listTagBindings",
-      "role": "roles/iam.supportUser",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/dlp.orgdriver",
       "service": "securesourcemanager",
       "method": "",
       "severity": "MEDIUM",
@@ -715,8 +715,8 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listTagBindings",
-      "role": "roles/resourcemanager.tagViewer",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/iam.supportUser",
       "service": "securesourcemanager",
       "method": "",
       "severity": "MEDIUM",
@@ -730,15 +730,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listTagBindings",
-      "role": "roles/securesourcemanager.viewer",
+      "change_type": "permission_removed_from_role",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/reader",
       "service": "securesourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -746,15 +746,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listTagBindings",
-      "role": "roles/resourcemanager.tagUser",
+      "change_type": "permission_removed_from_role",
+      "permission": "securesourcemanager.repositories.listEffectiveTags",
+      "role": "roles/dlp.projectdriver",
       "service": "securesourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -763,9 +763,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.instances.listTagBindings",
-      "role": "roles/dlp.orgdriver",
-      "service": "securesourcemanager",
+      "permission": "kokoro.builds.get",
+      "role": "roles/kokoro.admin",
+      "service": "kokoro",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -778,15 +778,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "securesourcemanager.instances.listTagBindings",
-      "role": "roles/reader",
-      "service": "securesourcemanager",
+      "change_type": "permission_added_to_role",
+      "permission": "kokoro.builds.get",
+      "role": "roles/iam.supportUser",
+      "service": "kokoro",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -795,9 +795,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "securesourcemanager.instances.listTagBindings",
-      "role": "roles/dlp.projectdriver",
-      "service": "securesourcemanager",
+      "permission": "kokoro.builds.get",
+      "role": "roles/reader",
+      "service": "kokoro",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -811,9 +811,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "biglake.rowAccessPolicies.getIamPolicy",
+      "permission": "discoveryengine.engines.discoverAgents",
       "role": "roles/iam.supportUser",
-      "service": "biglake",
+      "service": "discoveryengine",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -827,9 +827,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "biglake.rowAccessPolicies.getIamPolicy",
+      "permission": "discoveryengine.engines.discoverAgents",
       "role": "roles/reader",
-      "service": "biglake",
+      "service": "discoveryengine",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -842,15 +842,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "biglake.rowAccessPolicies.getIamPolicy",
-      "role": "roles/iam.securityReviewer",
-      "service": "biglake",
+      "change_type": "permission_added_to_role",
+      "permission": "ces.apps.deleteTagBinding",
+      "role": "roles/dlp.orgdriver",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -858,15 +858,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "biglake.rowAccessPolicies.getIamPolicy",
-      "role": "roles/iam.securityAdmin",
-      "service": "biglake",
+      "change_type": "permission_added_to_role",
+      "permission": "ces.apps.deleteTagBinding",
+      "role": "roles/resourcemanager.tagUser",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -875,9 +875,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "chronicle.caseDetections.get",
-      "role": "roles/chronicle.serviceAgent",
-      "service": "chronicle",
+      "permission": "ces.apps.deleteTagBinding",
+      "role": "roles/ces.admin",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -890,58 +890,10 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "aiplatform.sessions.get",
-      "role": "roles/aiplatform.serviceAgent",
-      "service": "aiplatform",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": false
-      }
-    },
-    {
-      "id": "2026-12-06-2757",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "aiplatform.sessions.get",
-      "role": "roles/dlp.projectdriver",
-      "service": "aiplatform",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": true
-      }
-    },
-    {
-      "id": "2026-12-06-2758",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "aiplatform.sessions.get",
-      "role": "roles/aiplatform.customCodeServiceAgent",
-      "service": "aiplatform",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "undocumented": false
-      }
-    },
-    {
-      "id": "2026-12-06-2759",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.sessions.get",
-      "role": "roles/iam.dataScientist",
-      "service": "aiplatform",
+      "permission": "ces.apps.deleteTagBinding",
+      "role": "roles/dlp.projectdriver",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -950,19 +902,67 @@
       }
     },
     {
-      "id": "2026-12-06-2760",
+      "id": "2026-12-06-2757",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.sessions.get",
-      "role": "roles/aiplatform.user",
-      "service": "aiplatform",
+      "permission": "chronicle.caseAlerts.operatePlaybook",
+      "role": "roles/chronicle.editor",
+      "service": "chronicle",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": false
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2758",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "chronicle.caseAlerts.operatePlaybook",
+      "role": "roles/chronicle.admin",
+      "service": "chronicle",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2759",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "aiplatform.memoryBanks.create",
+      "role": "roles/aiplatform.user",
+      "service": "aiplatform",
+      "method": "",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2760",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
+      "change_type": "permission_added_to_role",
+      "permission": "aiplatform.memoryBanks.create",
+      "role": "roles/iam.dataScientist",
+      "service": "aiplatform",
+      "method": "",
+      "severity": "HIGH",
+      "tags": [],
+      "details": {
+        "undocumented": true
       }
     },
     {
@@ -971,11 +971,11 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "aiplatform.sessions.get",
-      "role": "roles/dlp.orgdriver",
+      "permission": "aiplatform.memoryBanks.create",
+      "role": "roles/aiplatform.serviceAgent",
       "service": "aiplatform",
       "method": "",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "tags": [],
       "details": {
         "was_undocumented": true
@@ -986,15 +986,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.create",
-      "role": "roles/composer.serviceAgent",
-      "service": "networkservices",
+      "change_type": "permission_removed_from_role",
+      "permission": "aiplatform.memoryBanks.create",
+      "role": "roles/aiplatform.customCodeServiceAgent",
+      "service": "aiplatform",
       "method": "",
       "severity": "HIGH",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1003,11 +1003,11 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.create",
-      "role": "roles/dataflow.serviceAgent",
-      "service": "networkservices",
+      "permission": "alloydb.instances.connect",
+      "role": "roles/firebasedataconnect.serviceAgent",
+      "service": "alloydb",
       "method": "",
-      "severity": "HIGH",
+      "severity": "MEDIUM",
       "tags": [],
       "details": {
         "undocumented": true
@@ -1019,11 +1019,11 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "networkservices.extensionBindings.create",
-      "role": "roles/cloudtpu.serviceAgent",
-      "service": "networkservices",
+      "permission": "configdelivery.fleetPackages.createTagBinding",
+      "role": "roles/dlp.orgdriver",
+      "service": "configdelivery",
       "method": "",
-      "severity": "HIGH",
+      "severity": "MEDIUM",
       "tags": [],
       "details": {
         "undocumented": true
@@ -1034,15 +1034,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.create",
-      "role": "roles/aiplatform.serviceAgent",
-      "service": "networkservices",
+      "change_type": "permission_added_to_role",
+      "permission": "configdelivery.fleetPackages.createTagBinding",
+      "role": "roles/configdelivery.admin",
+      "service": "configdelivery",
       "method": "",
-      "severity": "HIGH",
+      "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1050,15 +1050,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.create",
-      "role": "roles/compute.networkAdmin",
-      "service": "networkservices",
+      "change_type": "permission_added_to_role",
+      "permission": "configdelivery.fleetPackages.createTagBinding",
+      "role": "roles/resourcemanager.tagUser",
+      "service": "configdelivery",
       "method": "",
-      "severity": "HIGH",
+      "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1067,11 +1067,11 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "networkservices.extensionBindings.create",
-      "role": "roles/networkservices.serviceExtensionsAdmin",
-      "service": "networkservices",
+      "permission": "configdelivery.fleetPackages.createTagBinding",
+      "role": "roles/dlp.projectdriver",
+      "service": "configdelivery",
       "method": "",
-      "severity": "HIGH",
+      "severity": "MEDIUM",
       "tags": [],
       "details": {
         "was_undocumented": true
@@ -1083,9 +1083,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "chronicle.remediationActionExecutions.get",
-      "role": "roles/iam.supportUser",
-      "service": "chronicle",
+      "permission": "resourcemanager.projects.list",
+      "role": "roles/telemetrymanagement.viewer",
+      "service": "resourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1099,9 +1099,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "chronicle.remediationActionExecutions.get",
-      "role": "roles/chronicle.serviceAgent",
-      "service": "chronicle",
+      "permission": "resourcemanager.projects.list",
+      "role": "roles/telemetrymanagement.admin",
+      "service": "resourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1114,15 +1114,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "chronicle.remediationActionExecutions.get",
-      "role": "roles/chronicle.admin",
-      "service": "chronicle",
+      "change_type": "permission_added_to_role",
+      "permission": "resourcemanager.projects.list",
+      "role": "roles/kokoro.editor",
+      "service": "resourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1130,15 +1130,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "chronicle.remediationActionExecutions.get",
-      "role": "roles/reader",
-      "service": "chronicle",
+      "change_type": "permission_added_to_role",
+      "permission": "resourcemanager.projects.list",
+      "role": "roles/kokoro.viewer",
+      "service": "resourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1146,15 +1146,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "chronicle.remediationActionExecutions.get",
-      "role": "roles/chronicle.editor",
-      "service": "chronicle",
+      "change_type": "permission_added_to_role",
+      "permission": "resourcemanager.projects.list",
+      "role": "roles/kokoro.admin",
+      "service": "resourcemanager",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1162,15 +1162,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "chronicle.remediationActionExecutions.get",
-      "role": "roles/chronicle.limitedViewer",
-      "service": "chronicle",
+      "change_type": "permission_added_to_role",
+      "permission": "storage.objects.list",
+      "role": "roles/automotivecustomdata.serviceAgent",
+      "service": "storage",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1179,9 +1179,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
+      "permission": "telemetrymanagement.routes.list",
       "role": "roles/iam.supportUser",
-      "service": "compute",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1194,15 +1194,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/dataflow.serviceAgent",
-      "service": "compute",
+      "change_type": "permission_removed_from_role",
+      "permission": "telemetrymanagement.routes.list",
+      "role": "roles/iam.securityAdmin",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1210,15 +1210,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/compute.networkViewer",
-      "service": "compute",
+      "change_type": "permission_removed_from_role",
+      "permission": "telemetrymanagement.routes.list",
+      "role": "roles/reader",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1226,15 +1226,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/composer.serviceAgent",
-      "service": "compute",
+      "change_type": "permission_removed_from_role",
+      "permission": "telemetrymanagement.routes.list",
+      "role": "roles/iam.securityReviewer",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1243,9 +1243,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/compute.networkUser",
-      "service": "compute",
+      "permission": "aiplatform.memoryRevisions.get",
+      "role": "roles/dlp.projectdriver",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1259,9 +1259,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/compute.viewer",
-      "service": "compute",
+      "permission": "aiplatform.memoryRevisions.get",
+      "role": "roles/aiplatform.serviceAgent",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1275,9 +1275,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/cloudtpu.serviceAgent",
-      "service": "compute",
+      "permission": "aiplatform.memoryRevisions.get",
+      "role": "roles/aiplatform.customCodeServiceAgent",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1290,15 +1290,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/notebooks.admin",
-      "service": "compute",
+      "change_type": "permission_removed_from_role",
+      "permission": "aiplatform.memoryRevisions.get",
+      "role": "roles/dlp.orgdriver",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1306,15 +1306,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/notebooks.legacyViewer",
-      "service": "compute",
+      "change_type": "permission_removed_from_role",
+      "permission": "aiplatform.memoryRevisions.get",
+      "role": "roles/aiplatform.user",
+      "service": "aiplatform",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1322,10 +1322,26 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
+      "change_type": "permission_removed_from_role",
+      "permission": "aiplatform.memoryRevisions.get",
+      "role": "roles/iam.dataScientist",
+      "service": "aiplatform",
+      "method": "",
+      "severity": "MEDIUM",
+      "tags": [],
+      "details": {
+        "was_undocumented": true
+      }
+    },
+    {
+      "id": "2026-12-06-2784",
+      "date": "2026-12-06",
+      "commit": "577bf9486767",
+      "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/notebooks.runner",
-      "service": "compute",
+      "permission": "faulttesting.exclusionWindows.listEffectiveTags",
+      "role": "roles/faulttesting.viewer",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1334,35 +1350,19 @@
       }
     },
     {
-      "id": "2026-12-06-2784",
-      "date": "2026-12-06",
-      "commit": "577bf9486767",
-      "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/reader",
-      "service": "compute",
-      "method": "",
-      "severity": "MEDIUM",
-      "tags": [],
-      "details": {
-        "was_undocumented": true
-      }
-    },
-    {
       "id": "2026-12-06-2785",
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/compute.instanceAdmin.v1",
-      "service": "compute",
+      "change_type": "permission_added_to_role",
+      "permission": "faulttesting.exclusionWindows.listEffectiveTags",
+      "role": "roles/resourcemanager.tagViewer",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1370,15 +1370,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/genomics.serviceAgent",
-      "service": "compute",
+      "change_type": "permission_added_to_role",
+      "permission": "faulttesting.exclusionWindows.listEffectiveTags",
+      "role": "roles/resourcemanager.tagUser",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1386,15 +1386,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_removed_from_role",
-      "permission": "compute.networkLocationBindings.get",
-      "role": "roles/compute.networkAdmin",
-      "service": "compute",
+      "change_type": "permission_added_to_role",
+      "permission": "faulttesting.exclusionWindows.listEffectiveTags",
+      "role": "roles/dlp.orgdriver",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "was_undocumented": true
+        "undocumented": true
       }
     },
     {
@@ -1403,9 +1403,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "telemetrymanagement.routes.get",
+      "permission": "faulttesting.exclusionWindows.listEffectiveTags",
       "role": "roles/iam.supportUser",
-      "service": "telemetrymanagement",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1419,9 +1419,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "telemetrymanagement.routes.get",
+      "permission": "faulttesting.exclusionWindows.listEffectiveTags",
       "role": "roles/reader",
-      "service": "telemetrymanagement",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1434,15 +1434,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "alloydb.operations.get",
-      "role": "roles/firebasedataconnect.serviceAgent",
-      "service": "alloydb",
+      "change_type": "permission_removed_from_role",
+      "permission": "faulttesting.exclusionWindows.listEffectiveTags",
+      "role": "roles/dlp.projectdriver",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1451,9 +1451,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "biglake.rowAccessPolicies.list",
+      "permission": "telemetrymanagement.locations.list",
       "role": "roles/iam.supportUser",
-      "service": "biglake",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1467,9 +1467,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "biglake.rowAccessPolicies.list",
-      "role": "roles/reader",
-      "service": "biglake",
+      "permission": "telemetrymanagement.locations.list",
+      "role": "roles/iam.securityAdmin",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1483,9 +1483,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "biglake.rowAccessPolicies.list",
-      "role": "roles/iam.securityReviewer",
-      "service": "biglake",
+      "permission": "telemetrymanagement.locations.list",
+      "role": "roles/reader",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1499,9 +1499,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_removed_from_role",
-      "permission": "biglake.rowAccessPolicies.list",
-      "role": "roles/iam.securityAdmin",
-      "service": "biglake",
+      "permission": "telemetrymanagement.locations.list",
+      "role": "roles/iam.securityReviewer",
+      "service": "telemetrymanagement",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1515,9 +1515,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.repositories.listTagBindings",
-      "role": "roles/iam.supportUser",
-      "service": "securesourcemanager",
+      "permission": "alloydb.databases.get",
+      "role": "roles/firebasedataconnect.serviceAgent",
+      "service": "alloydb",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1531,9 +1531,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.repositories.listTagBindings",
-      "role": "roles/securesourcemanager.repoAdmin",
-      "service": "securesourcemanager",
+      "permission": "faulttesting.experimentTemplates.createTagBinding",
+      "role": "roles/dlp.orgdriver",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1547,9 +1547,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.repositories.listTagBindings",
-      "role": "roles/resourcemanager.tagViewer",
-      "service": "securesourcemanager",
+      "permission": "faulttesting.experimentTemplates.createTagBinding",
+      "role": "roles/resourcemanager.tagUser",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1562,15 +1562,15 @@
       "date": "2026-12-06",
       "commit": "577bf9486767",
       "dimension": "role_permissions",
-      "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.repositories.listTagBindings",
-      "role": "roles/securesourcemanager.viewer",
-      "service": "securesourcemanager",
+      "change_type": "permission_removed_from_role",
+      "permission": "faulttesting.experimentTemplates.createTagBinding",
+      "role": "roles/dlp.projectdriver",
+      "service": "faulttesting",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
       "details": {
-        "undocumented": true
+        "was_undocumented": true
       }
     },
     {
@@ -1579,9 +1579,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.repositories.listTagBindings",
-      "role": "roles/resourcemanager.tagUser",
-      "service": "securesourcemanager",
+      "permission": "ces.apps.listTagBindings",
+      "role": "roles/ces.guardrailsEditor",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
@@ -1595,9 +1595,9 @@
       "commit": "577bf9486767",
       "dimension": "role_permissions",
       "change_type": "permission_added_to_role",
-      "permission": "securesourcemanager.repositories.listTagBindings",
-      "role": "roles/dlp.orgdriver",
-      "service": "securesourcemanager",
+      "permission": "ces.apps.listTagBindings",
+      "role": "roles/ces.admin",
+      "service": "ces",
       "method": "",
       "severity": "MEDIUM",
       "tags": [],
